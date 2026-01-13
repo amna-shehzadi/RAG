@@ -69,6 +69,8 @@ To run this project, you need the following installed:
 
 6. **Run the notebook**. Open `RAG_Project_Notebook.ipynb` in Jupyter Notebook or JupyterLab.
 
+7. **Download the Data from Kaggle**. The Kaggle Username input is: `Amna Shehzadi` and Kaggle Key will be `amnashehzadi01`
+
 ## Usage
 
 1. **Launch Jupyter Notebook**:
