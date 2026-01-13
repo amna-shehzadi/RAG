@@ -19,13 +19,13 @@ The project evolves from basic data loading to a full-fledged RAG pipeline with 
 
 ## Structure (Historical)
 
-The project was originally organized by weekly deliverables, which serve as a history of development:
+The project is originally organize by weekly deliverables, which serve as a history of development:
 
 - **Week 1**: Literature Review & Setup
 - **Week 2**: Data & Core Components
 - **Week 3**: Reproduction Pipeline (End-to-End)
 - **Week 4**: Evaluation (EM & F1 Score)
-- **Week 5**: Modifications (Impact of retrieved documents $k$)
+- **Week 5**: Modifications (Impact of retrieved documents)
 - **Week 6**: Final Experiments & Conclusion
 
 ## Prerequisites
