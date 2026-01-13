@@ -16,8 +16,6 @@ The project evolves from basic data loading to a full-fledged RAG pipeline with 
   - Robust Data Loading (Kaggle/Local)
   - Recursive Chunking & Metadata Enrichment
   - FAISS Indexing & Visualization
-  - **Advanced Pipeline**: Retrieval + Cross-Encoder Re-Ranking + Generation
-  - **Dashboard Evaluation**: Faithfulness/Relevance metrics with heatmap visualizations.
 
 ## Structure (Historical)
 
