@@ -84,5 +84,5 @@ To run this project, you need the following installed:
 
 ## References
 
-- [Kaggle Dataset: Sample RAG Knowledge Item Dataset](https://www.kaggle.com/datasets/jpmiller/sample-rag-knowledge-item-dataset)
+- [Kaggle Dataset: Sample RAG Knowledge Item Dataset](https://www.kaggle.com/datasets/dkhundley/sample-rag-knowledge-item-dataset)
 - [Original Paper: Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](https://arxiv.org/abs/2005.11401)
